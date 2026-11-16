@@ -433,11 +433,12 @@ const PROJECTS = [
   {
     title: "MyIDTravel Integration",
     category: "Aviation & Ops",
-    desc: "Backend automation that fetches empty legs via GraphQL, reformats them and pushes a CSV to an airline partner's SFTP every 15 minutes — fully unattended on a VM.",
-    arch: ["🐍 Python backend automation · GraphQL/SFTP", "⏱ Cron on a VM · unattended"],
-    tech: ["Python", "GraphQL", "SFTP", "Cron"],
-    status: "private",
-    icon: "🔄"
+    desc: "Backend automation that fetches empty legs via GraphQL, reformats them and pushes a CSV to an airline partner's SFTP every 15 minutes — fully unattended on a VM. Paired with a live mobile status dashboard that monitors the whole pipeline in real time (last push, flights online, discarded rows, file state on the partner server).",
+    arch: ["🐍 Python backend · GraphQL/SFTP", "📊 Live status dashboard · Vercel proxy", "⏱ Cron on a VM · unattended"],
+    tech: ["Python", "GraphQL", "SFTP", "Vercel"],
+    status: "live",
+    icon: "🔄",
+    appLink: "https://myidtravel-status.vercel.app"
   },
   {
     title: "Flight Logbook",
