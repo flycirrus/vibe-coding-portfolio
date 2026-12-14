@@ -443,11 +443,20 @@ const PROJECTS = [
   {
     title: "Flight Logbook",
     category: "Data & Business",
-    desc: "A digital pilot logbook that imports an existing Excel logbook into a proper database, with validation of flight hours and PIC time.",
-    arch: ["🗄 SQLite database · Prisma ORM", "📥 Excel import pipeline"],
-    tech: ["Next.js", "Prisma", "SQLite", "TypeScript"],
+    desc: "A digital pilot logbook: an existing Excel logbook is imported into a proper database, with validation of flight hours and PIC time. Rebuilt on a full web stack with a user/password login and a mobile-friendly nav — 921 flights already migrated to the online database.",
+    arch: ["🗄 PostgreSQL · Prisma ORM", "🔐 NextAuth login · mobile-friendly", "📥 Excel import · 921 flights migrated"],
+    tech: ["Next.js", "Prisma", "PostgreSQL", "NextAuth", "TypeScript"],
     status: "dev",
     icon: "🛫"
+  },
+  {
+    title: "Kids Local — Family Places Finder",
+    category: "Data & Business",
+    desc: "Client project (reference): a parents' app for discovering kid-friendly places — restaurants & cafés, indoor and outdoor — around the client's region. ~680 curated spots with category filters, an OpenStreetMap map view, and a login-protected admin area with a moderation workflow (pending / approved / rejected). Mobile-first. Shown anonymized.",
+    arch: ["🗄 PostgreSQL · Prisma ORM", "🗺 Leaflet · OpenStreetMap", "🔐 Login · admin moderation"],
+    tech: ["Next.js", "React", "Prisma", "PostgreSQL", "Tailwind"],
+    status: "private",
+    icon: "🗺"
   }
 ];
 
